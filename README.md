@@ -68,6 +68,12 @@ THz-DGS-AMC-Antenna/
 └── requirements.txt
 ```
 
+### Raw CST results (download)
+
+The full CST result folders for every model are about 6.5 GB (3.8 GB zipped). They include S-parameters, far-field data, all field monitors, mesh and logs, and are published as zip files in the release **[CST raw results (v1.0)](https://github.com/ahmeddghazyy/THz-DGS-AMC-Antenna/releases/tag/v1.0-cst-results)**.
+
+To use them, extract a zip into `cst_models/` so that each `.cst` file sits next to its result folder, for example `THz_Hybrid.cst` and `THz_Hybrid/`. CST will then open the model with all results, with no need to re-run the solver.
+
 ## Antenna design
 
 ![Geometry](simulation/results/fig/geom.png)
