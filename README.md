@@ -1,8 +1,8 @@
 # THz-DGS-AMC-Antenna
 
-**DGS-AMC enhanced terahertz microstrip patch antenna at 0.55 THz, with SAR analysis using a layered human-head phantom. Full CST Studio Suite 2025 models, Python automation, simulation data and thesis report.**
+**DGS-AMC enhanced terahertz microstrip patch antenna at 0.55 THz, with SAR analysis using a layered human-head phantom. Full CST Studio Suite 2025 models, Python automation, simulation data and full technical report.**
 
-Author: **Ahmed Ghazy**. Master's thesis project.
+Author: **Ahmed Ghazy**. Independent research project, supervised by Prof. Ahmed Hassan Abd El-Malek and Dr. Anwer Sayed.
 
 [[Introduction](#introduction)] [[Repository layout](#repository-layout)] [[Antenna design](#antenna-design)] [[Results](#results)] [[Head phantom and SAR](#head-phantom-and-sar)] [[Tolerance and robustness](#manufacturing-tolerance-and-robustness)] [[Reproduce the simulations](#reproduce-the-simulations)] [[License and citation](#license-and-citation)]
 
@@ -62,7 +62,7 @@ THz-DGS-AMC-Antenna/
 │   └── results/           simulation data (*.json metrics, *_S11.txt, *_ff.json)
 │       ├── fields/        raw field exports at 0.55 THz (E, H, surface current, power flow, loss; ASCII)
 │       └── fig/           all figures
-├── docs/                  thesis report (PDF)
+├── docs/                  technical report (PDF)
 ├── CITATION.cff
 ├── LICENSE
 └── requirements.txt
@@ -240,7 +240,7 @@ If you use this work, please cite it (see [CITATION.cff](CITATION.cff)):
 
 ```
 A. Ghazy, "Design and Optimization of a DGS-AMC Enhanced Terahertz Microstrip Patch Antenna
-with SAR Analysis Using a Human Head Phantom," Master's thesis project, 2026.
+with SAR Analysis Using a Human Head Phantom," independent research project, 2026.
 [Online]. Available: https://github.com/ahmeddghazyy/THz-DGS-AMC-Antenna
 ```
 
