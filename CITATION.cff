@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this design, data or code, please cite it as below."
+title: "Design and Optimization of a DGS-AMC Enhanced Terahertz Microstrip Patch Antenna with SAR Analysis Using a Human Head Phantom"
+type: software
+authors:
+  - family-names: "Ghazy"
+    given-names: "Ahmed"
+version: "1.0"
+date-released: "2026-12-29"
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/ahmeddghazyy/THz-DGS-AMC-Antenna"
+keywords:
+  - terahertz antenna
+  - microstrip patch
+  - defected ground structure
+  - artificial magnetic conductor
+  - SAR
+  - CST Studio Suite

@@ -1,0 +1,3 @@
+numpy
+matplotlib
+# The CST Python API (cst.interface, cst.results) ships with CST Studio Suite 2025 and is not on PyPI.
