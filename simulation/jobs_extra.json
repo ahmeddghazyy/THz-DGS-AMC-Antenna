@@ -1,0 +1,10 @@
+[["THz_Hybrid", "hyb_pt_m02", {"Wp0": "194412", "Lp0": "132457", "yi0": "42728", "gi0": "10682"}, false],
+ ["THz_Hybrid", "hyb_pt_p02", {"Wp0": "202348", "Lp0": "137863", "yi0": "44472", "gi0": "11118"}, false],
+ ["THz_Hybrid", "gap_4", {"Wp0": "198380", "Lp0": "135160", "yi0": "43600", "gi0": "10900", "air_gap": "4000"}, false],
+ ["THz_Hybrid", "gap_12", {"air_gap": "12000"}, false],
+ ["THz_Hybrid", "gap_20", {"air_gap": "20000"}, false],
+ ["THz_Hybrid", "hybrid_chk", {"air_gap": "8000"}, false],
+ ["THz_DGS", "dgs_yc_-60", {"dgs_yc": "-60000"}, false],
+ ["THz_DGS", "dgs_yc_-85", {"dgs_yc": "-85000"}, false],
+ ["THz_DGS", "dgs_yc_-135", {"dgs_yc": "-135000"}, false],
+ ["THz_DGS", "dgs_chk", {"dgs_yc": "-110000"}, false]]
