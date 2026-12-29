@@ -59,7 +59,9 @@ THz-DGS-AMC-Antenna/
 │   ├── dips.py            resonance / bandwidth post-processing of every S11 file
 │   ├── fieldexp.py        exports field monitors (E, H, J, power flow, loss) as ASCII
 │   ├── plots.py, make_figs.py, fieldplots.py, geom.py   figure generation
-│   └── results/           simulation data (*.json metrics, *_S11.txt, *_ff.json) and fig/
+│   └── results/           simulation data (*.json metrics, *_S11.txt, *_ff.json)
+│       ├── fields/        raw field exports at 0.55 THz (E, H, surface current, power flow, loss; ASCII)
+│       └── fig/           all figures
 ├── docs/                  thesis report (PDF)
 ├── CITATION.cff
 ├── LICENSE
