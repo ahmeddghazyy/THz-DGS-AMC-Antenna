@@ -6,7 +6,7 @@ Author: **Ahmed Ghazy**. Master's thesis project.
 
 [[Introduction](#introduction)] [[Repository layout](#repository-layout)] [[Antenna design](#antenna-design)] [[Results](#results)] [[Head phantom and SAR](#head-phantom-and-sar)] [[Tolerance and robustness](#manufacturing-tolerance-and-robustness)] [[Reproduce the simulations](#reproduce-the-simulations)] [[License and citation](#license-and-citation)]
 
-[[Report (PDF)](docs/THz_DGS_AMC_Antenna_Report.pdf)]
+[[Report (PDF)](docs/THz_DGS_AMC_Antenna_Report.pdf)] [[Raw CST results (Release)](https://github.com/ahmeddghazyy/THz-DGS-AMC-Antenna/releases/tag/v1.0-cst-results)] [[Full project on Google Drive](https://drive.google.com/drive/folders/1vO0BQriIhW_Ac-PXCsu8leP7B3KDAdGQ)]
 
 ## Introduction
 
@@ -72,7 +72,9 @@ THz-DGS-AMC-Antenna/
 
 The full CST result folders for every model are about 6.5 GB (3.8 GB zipped). They include S-parameters, far-field data, all field monitors, mesh and logs, and are published as zip files in the release **[CST raw results (v1.0)](https://github.com/ahmeddghazyy/THz-DGS-AMC-Antenna/releases/tag/v1.0-cst-results)**.
 
-To use them, extract a zip into `cst_models/` so that each `.cst` file sits next to its result folder, for example `THz_Hybrid.cst` and `THz_Hybrid/`. CST will then open the model with all results, with no need to re-run the solver.
+The complete project (CST models with their result folders already unpacked, scripts, data, figures and report) is also available on **[Google Drive](https://drive.google.com/drive/folders/1vO0BQriIhW_Ac-PXCsu8leP7B3KDAdGQ)**. Anyone with the link can view and download it.
+
+To use the release zips, extract a zip into `cst_models/` so that each `.cst` file sits next to its result folder, for example `THz_Hybrid.cst` and `THz_Hybrid/`. CST will then open the model with all results, with no need to re-run the solver.
 
 ## Antenna design
 
